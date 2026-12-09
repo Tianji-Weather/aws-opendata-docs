@@ -93,10 +93,10 @@ print(t2m)
 | Surface latent heat flux | `LHTFLsfc` | The heat released into the atmosphere during the evaporation of surface moisture, in the form of latent heat of phase change. | W/m² | time × lat × lon |
 | Stoelinga simulated maximum (composite) reflectivity | `max_reflectivity` | The maximum radar reflectivity simulated by TJ-NWP based on water vapor-related physical quantities, representing the maximum echo intensity from the entire air column. | dBz | time × lat × lon |
 | Total surface precipitation rate | `PRATEsfc` | The total amount of water (rain, snow, sleet, ice, etc.) that falls to the Earth's surface per unit time. | mm/h | time × lat × lon |
-| Graupel Precipitation (Cumulative) | `preg` | The accumulated depth of graupel precipitation over a 1-hour period. | mm | time × lat × lon |
-| Icefall (Cumulative) | `prei` | The cumulative amount of precipitation in the ice phase over a 1-hour period, as equivalent liquid water depth. | mm | time × lat × lon |
-| Rainfall (Cumulative) | `prer` | The accumulated precipitation over a 1-hour period. | mm | time × lat × lon |
-| Snowfall (Cumulative) | `pres` | The cumulative amount of snowfall converted to liquid water over a 1-hour period. | mm | time × lat × lon |
+| Graupel Precipitation (Cumulative) | `preg` | The accumulated graupel precipitation since the model initialization time. | mm | time × lat × lon |
+| Icefall (Cumulative) | `prei` | The accumulated ice-phase precipitation since the model initialization time, expressed as equivalent liquid water depth. | mm | time × lat × lon |
+| Rainfall (Cumulative) | `prer` | The accumulated total precipitation since the model initialization time. | mm | time × lat × lon |
+| Snowfall (Cumulative) | `pres` | The accumulated snowfall since the model initialization time, expressed as equivalent liquid water depth. | mm | time × lat × lon |
 | Corrected Surface Pressure | `psz` | The air pressure converted to sea level after eliminating the influence of altitude. | Pa | time × lat × lon |
 | Corrected Sea Level Pressure | `qnh` | Corrected Sea Level Pressure for aviation meteorology, based on the assumptions of the aviation standard atmosphere. | Pa | time × lat × lon |
 | 2-meter Relative Humidity | `rh2m` | The ratio of the actual water vapor pressure of air to the saturated vapor pressure at the same temperature at a height of 2 meters above the ground. | % | time × lat × lon |
